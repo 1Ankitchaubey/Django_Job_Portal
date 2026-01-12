@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>{{ job.title }}</h2>
+<p>{{ job.description }}</p>
+<a href="/job/{{ job.id }}/apply/" class="btn btn-success">Apply</a>
+{% endblock %}

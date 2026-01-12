@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Apply: {{ job.title }}</h3>
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <input type="file" name="resume" required>
+    <br><br>
+    <button class="btn btn-primary">Submit</button>
+</form>
+{% endblock %}

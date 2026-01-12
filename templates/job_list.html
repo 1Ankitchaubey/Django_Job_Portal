@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Jobs</h2>
+{% for job in jobs %}
+<div class="card mb-2 p-3">
+    <h4>{{ job.title }}</h4>
+    <p>{{ job.company }} | {{ job.location }}</p>
+    <a href="/job/{{ job.id }}/" class="btn btn-primary btn-sm">View</a>
+</div>
+{% endfor %}
+{% endblock %}
